@@ -1,0 +1,5 @@
+period_id,qualifying_start,qualifying_end,qualifying_window_days,evidence_start,evidence_end,evidence_calendar_days,evidence_reported_days,evidence_coverage_pct,evidence_elevated_high_days,evidence_mean_load,evidence_peak_load,evidence_peak_date,evidence_reported_net_intake,minimum_window_report_count,start_evidence_truncated,continues_at_dataset_end,end_reason
+1,2023-05-07,2023-05-22,16,2023-04-24,2023-05-22,29,21,72.41379310344827,17,8671.047619047618,9084,2023-05-11,-1807,10,False,False,Rule no longer met
+2,2023-08-10,2023-08-14,5,2023-07-28,2023-08-14,18,10,55.55555555555556,8,8573.3,9149,2023-08-10,-910,8,False,False,Insufficient reporting
+3,2023-08-27,2024-01-15,142,2023-08-14,2024-01-15,155,102,65.80645161290323,101,10473.882352941177,11762,2023-12-20,-19132,8,False,False,Rule no longer met
+4,2024-01-31,2024-03-25,55,2024-01-18,2024-03-25,68,47,69.11764705882354,43,8714.08510638298,9327,2024-03-06,-29,9,False,False,Rule no longer met

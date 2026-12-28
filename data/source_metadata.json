@@ -1,0 +1,20 @@
+{
+  "dataset": "HHS Unaccompanied Alien Children Program daily snapshot",
+  "source_type": "User-supplied company assignment CSV",
+  "original_filename": "HHS_Unaccompanied_Alien_Children_Program.csv",
+  "repository_path": "data/raw/hhs_uac_daily.csv",
+  "source_url": null,
+  "retrieval_date": null,
+  "date_range": [
+    "2023-01-12",
+    "2025-12-21"
+  ],
+  "raw_rows": 1170,
+  "empty_rows": 450,
+  "reported_dates": 720,
+  "calendar_days": 1075,
+  "missing_dates": 355,
+  "normalized_sha256": "9a0abf7ce771f7637b38c45654172af8e462ebf2b4f2ede9b38df5f3ddbc1a68",
+  "normalization": "CRLF line endings converted to LF; fields and records unchanged.",
+  "notes": "No record-level personal information in supplied columns. Original download URL and redistribution terms were not supplied. The archived XLSX was not used in this analysis."
+}

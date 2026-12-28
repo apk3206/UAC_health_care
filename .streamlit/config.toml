@@ -1,0 +1,20 @@
+# Native theme, adapted from the bundled minimal theme for a light analytical dashboard.
+[theme]
+base = "light"
+primaryColor = "#087f8c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f7"
+textColor = "#18313d"
+borderColor = "#dce5e9"
+baseRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "sans-serif"
+chartCategoricalColors = ["#087f8c", "#3966c2", "#9b6bb3", "#d88724", "#c64756"]
+
+[theme.sidebar]
+backgroundColor = "#f5f8fa"
+secondaryBackgroundColor = "#ffffff"
+
+[browser]
+gatherUsageStats = false
